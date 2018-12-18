@@ -1,0 +1,1 @@
+Welcome to the sso wiki!This my first sso demo of springboot springSecurityOauth2 Jwt mongodb dubbo,you can get which you want to receive
